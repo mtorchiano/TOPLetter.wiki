@@ -6,6 +6,8 @@ The latest released version is 0.2.1.
 
 To understand how you can write an official letter, [here](https://github.com/mtorchiano/TOPLetter/blob/master/EsempioLettera.tex) is the source for the letter and [here](https://github.com/mtorchiano/TOPLetter/raw/master/EsempioLettera.pdf) you can see the result.
 
-For more documentation please look at the official documentation in [PDF](https://github.com/mtorchiano/TOPLetter/blob/master/TOPletter.pdf?raw=true) or the [online version](https://github.com/mtorchiano/TOPLetter/wiki/Usage)
+For more documentation please look at the official documentation in [PDF](https://github.com/mtorchiano/TOPLetter/blob/master/TOPletter.pdf?raw=true) or the [online version](Usage).
+
+There is also a very [basic example](Example).
 
 
