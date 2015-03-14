@@ -8,7 +8,7 @@ The usage of the document class is extremely straightforward:
   i.e. organization details, personal information, and letter subject.
 - the body of the letter can be written as a regular LaTeX document.
 
-An example of a document using the TOPletter class is provided in section 3 below.
+An example of a document using the TOPletter class is [provided](Example).
 
 ## Organizational Unit
 The name of the department can be specified using the `\dipartimentoDi{⟨department name⟩}` macro.
