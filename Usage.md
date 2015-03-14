@@ -1,6 +1,6 @@
 The usage of the document class is extremely straightforward:
 
-- install the package (see [Manual-Installation]()) or just copy `TOPletter.cls` and `LogoPolitoBlu.pdf`
+- install the package (see [Manual Installation](Manual-Installation)) or just copy `TOPletter.cls` and `LogoPolitoBlu.pdf`
   in your current folder
 - theTOPletterdocumentclassmustbedeclaredasthebaseforthedocument.
   i.e. using \documentclass{TOPletter}.
