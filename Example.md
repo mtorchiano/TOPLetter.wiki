@@ -1,4 +1,4 @@
-Here is very basic example of source for a letter, the output can be found in ExampleLetter.pdf.
+Here is very basic example of source for a letter, the output can be found in [`ExampleLetter.pdf`](https://github.com/mtorchiano/TOPLetter/blob/master/ExampleLetter.pdf?raw=true).
 ```
 \documentclass[english]{TOPletter}
 
