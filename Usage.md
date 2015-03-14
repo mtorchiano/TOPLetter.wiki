@@ -2,8 +2,8 @@ The usage of the document class is extremely straightforward:
 
 - install the package (see [Manual Installation](Manual-Installation)) or just copy `TOPletter.cls` and `LogoPolitoBlu.pdf`
   in your current folder
-- theTOPletterdocumentclassmustbedeclaredasthebaseforthedocument.
-  i.e. using \documentclass{TOPletter}.
+- the TOPletter document class must be declared as the base for the document.
+  i.e. using `\documentclass{TOPletter}` at the top of the document.
 - the customization macros must be used to define the details of the letter,
   i.e. organization details, personal information, and letter subject.
 - the body of the letter can be written as a regular LaTeX document.
