@@ -9,9 +9,9 @@ TeX system distribution:
 
 * run `pdflatex` on `TOPletter.dtx` in order to get the documentation class (in English)
 
-* move the .tex and .cls to `.../texmf/tex/latex/TOPletter`
+* move `TOPletter.cls` and `LogoPolitoBlu.pdf` to `.../texmf/tex/latex/TOPletter`
 
-* move the `TOPletter.pdf` file plus the README file to `.../texmf/doc/latex/TOPletter`.
+* move the `TOPletter.pdf`, the other `.pdf`, `.tex`, and `README` to `.../texmf/doc/latex/TOPletter`.
 
 If the mentioned folders do not exist, create them.
 
