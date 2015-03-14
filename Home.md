@@ -10,3 +10,4 @@ For more documentation please look at the official documentation in [PDF](https:
 
 There is also a very [basic example](Example).
 
+There are some [basic installation instructions](Install)
