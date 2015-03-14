@@ -30,7 +30,7 @@ The above information is mandatory and an error is reported if any is missing. \
 `\firma{⟨image file⟩}` defines an image file (typically a PNG) that contains a
 scanned signature of the person.
 
-# Letter Details
+## Letter Details
 `\soggetto{⟨subject⟩}` defines the subject of the letter, that will appear, at the top of the letter preceded by the word ”Subject:” (or ”Soggetto:” if the language is italian).
 
 The above macro is the only mandatory for the letter details.
