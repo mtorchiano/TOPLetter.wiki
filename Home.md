@@ -10,4 +10,6 @@ For more documentation please look at the official documentation in [PDF](https:
 
 There is also a very [basic example](Example).
 
-There are some [basic installation instructions](Manual-Installation)
+There are some [basic installation instructions](Manual-Installation).
+
+Final note: the name is a humble homage to the well-known [`toptesi`](http://www.ctan.org/pkg/toptesi) package.
