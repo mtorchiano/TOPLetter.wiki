@@ -1,0 +1,30 @@
+Here is very basic example of source for a letter, the output can be found in ExampleLetter.pdf.
+```
+\documentclass[english]{TOPletter}
+
+%% Load any additional package
+\usepackage{lipsum}
+\IfLanguageName{italian}{ %% italian names
+  \dipartimentoDi{Disegno e Animazione}
+  \ruolo{Produttore}
+}{%% english names
+  \dipartimentoDi{Comics and Cartoons}
+  \ruolo{Producer}
+}
+
+%% personal details
+\nome{Walt DISNEY}
+\telefono{+1 555 123 4567}
+\email{walt.disney@polito.it}
+\homepage{http://www.polito.it/wdisney/}
+
+%% Subject
+\soggetto{Sample letter}
+\begin{document}
+
+%% Letter content
+This is the typical appearance of a PoliTo letter.
+\lipsum
+
+\end{document}
+```
